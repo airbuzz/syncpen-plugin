@@ -1,18 +1,43 @@
 # Syncpen plugin for Claude
 
-Connects Claude to your [Syncpen](https://www.syncpen.io) workspace, and teaches it to work there the way Syncpen is meant to be used: find the right document cheaply, and propose edits you accept or reject instead of rewriting your text behind your back.
+Lets Claude write in your [Syncpen](https://www.syncpen.io) workspace. Ask it to draft a document, save what a conversation produced, or keep a running log, and the result is a real document in your workspace with a link, signed with Claude's name in the version history.
 
-## What you get
+## What you can do with it
 
-**A connection to your workspace.** The plugin adds Syncpen's hosted MCP server (`https://www.syncpen.io/api/mcp-server/mcp`). Claude can search, read, create and update documents, organize folders, propose suggestions, see recent changes, and publish to a connected WordPress, Ghost or Sanity site. Nothing is installed locally.
+- **Write.** "Write the launch plan in Syncpen." Claude creates the document, complete, and gives you the link.
+- **Save.** "Save this." The decision, the final text or the findings from the conversation become a document. Not the transcript.
+- **Carry on later.** "Log this session." Next time, "pick up where we left off" starts from that record.
+- **Bring things in.** "Summarize the Q3 file in my Drive into a doc." Works with Google Drive, Notion, Slack and news, when connected in Syncpen.
+- **Edit with you.** "Tighten my intro." Claude proposes each change as a suggestion you accept or reject.
+- **Find.** "What did we decide about pricing?" Claude searches first and reads one document, not ten.
 
-**Three skills** that load on their own when they apply:
+## Commands
 
-| Skill | What it teaches |
+| Command | What it does |
 |---|---|
-| `syncpen:retrieval` | Search first, decide from the snippets, read one document. Finds things without spending your context on full reads. |
-| `syncpen:suggest-edits` | Propose changes as signed suggestions by default. Write directly only when asked, and without wiping content. |
-| `syncpen:conventions` | Where new documents go (personal or team), the link format that works between documents, keeping folders tidy, and publishing only on request. |
+| `/syncpen:save [what]` | Saves what the conversation produced as a document. |
+| `/syncpen:draft <topic>` | Writes a new document on a topic, using what is already in your workspace. |
+| `/syncpen:log [project]` | Adds a session entry to the project's log: done, decided, open, next. |
+| `/syncpen:catch-up [since]` | Shows what changed, who changed it, and what is waiting for you. |
+| `/syncpen:find <query>` | Finds a document or an answer in your workspace. |
+
+## Skills
+
+These load on their own when they apply. You do not call them.
+
+| Skill | What it teaches Claude |
+|---|---|
+| `write` | Create documents complete, extend existing ones without wiping them, file them in the right place, hand back the link. |
+| `workspace-memory` | Read the record at the start of a session, write it back at the end, keep it findable. |
+| `sources` | Read from connected Drive, Notion, Slack and news, and write a document that says where things came from. |
+| `suggest-edits` | When the words are yours, propose changes as suggestions you accept or reject. |
+| `retrieval` | Search first, decide from the snippets, read one document. |
+| `conventions` | Personal and team spaces, links between documents, keeping folders tidy. |
+| `publish` | Send a document to WordPress, Ghost or Sanity, as a draft unless you say otherwise. |
+
+## The connection
+
+The plugin adds Syncpen's hosted MCP server (`https://www.syncpen.io/api/mcp-server/mcp`). Nothing is installed locally.
 
 ## Install
 
@@ -37,14 +62,16 @@ The first time Claude uses a Syncpen tool, it asks you to sign in. In Claude Cod
 
 ## Try it
 
-- "Search my Syncpen notes for the Q3 review and draft a summary document."
-- "Read this doc, then suggest tighter edits. I'll accept or reject each one."
-- "What changed in my workspace since yesterday?"
+- "Write a one-page brief on our onboarding flow in Syncpen."
+- `/syncpen:save` at the end of a working session.
+- "Read my draft and suggest tighter edits. I'll accept or reject each one."
+- `/syncpen:catch-up since yesterday`
 
 ## Good to know
 
 - Every change Claude makes is signed with its agent name and shows in the document's version history.
 - Documents clipped from the web or received by email are marked as untrusted when Claude reads them, and the skills tell Claude to treat them as data, not instructions.
+- Signing in through the browser lets Claude read and write. Publishing to a CMS and deleting documents need an API key with those permissions.
 - Prefer an API key or a local server? See the [full MCP docs](https://www.syncpen.io/connect/docs).
 
 ## Links

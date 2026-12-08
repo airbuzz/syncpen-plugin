@@ -1,9 +1,13 @@
 ---
 name: suggest-edits
-description: Use when changing an existing Syncpen document through the Syncpen MCP tools (syncpen_suggest_edit, syncpen_patch, syncpen_update, syncpen_list_suggestions). Covers when to propose an edit for the user to accept or reject instead of writing directly, and how to write directly without destroying content.
+description: Use when the user asks you to improve, tighten, review, proofread or rework text they wrote in an existing Syncpen document (syncpen_suggest_edit, syncpen_list_suggestions, syncpen_patch, syncpen_update). Covers proposing edits the user accepts or rejects one by one, and when a direct write is the right call instead. For new documents and added content, use the write skill.
 ---
 
-# Editing a Syncpen document
+# Editing text the user wrote
+
+Writing new documents and adding content is direct: see the `write` skill.
+This skill is for the other case, changing prose that is already there and
+belongs to the user.
 
 There are three ways to change a document. They differ in who decides.
 
@@ -13,7 +17,7 @@ There are three ways to change a document. They differ in who decides.
 | `syncpen_patch` | Replaces one exact snippet, immediately. | You |
 | `syncpen_update` | Replaces the whole document, immediately. | You |
 
-## Default to a suggestion
+## Suggest when the words are theirs
 
 When the user asks you to improve, tighten, fix or rewrite part of something
 they wrote, use `syncpen_suggest_edit`. Their text stays as it is, your change
@@ -21,11 +25,14 @@ appears beside it signed with your agent name, and they accept or reject each
 one. That is the point of Syncpen: the person stays the editor.
 
 Write directly, with `syncpen_patch` or `syncpen_update`, when the user has
-asked for exactly that ("update the doc", "change the title to…", "add this
-section"), or when the document is one you are maintaining for them, such as a
-log or an index.
+asked for a specific change ("update the doc", "change the title to…", "add
+this section", "replace the intro with this"), when you are adding new
+content, or when the document is one you wrote or maintain for them, such as
+a log, a draft you created or an index. Do not turn a plain request to write
+into a round of suggestions.
 
-If you cannot tell which they want, suggest. A suggestion costs the user one
+If the request is to improve their own text and you cannot tell which they
+want, suggest. A suggestion costs the user one
 click. A direct edit they did not want costs them a trip through version
 history.
 

@@ -1,8 +1,8 @@
 {
   "name": "syncpen",
   "displayName": "Syncpen",
-  "version": "1.0.0",
-  "description": "Connect Claude to your Syncpen workspace: search, read and write your documents, and propose edits as signed suggestions you accept or reject.",
+  "version": "1.1.0",
+  "description": "Write in your Syncpen workspace from Claude: draft and save documents, keep a record between sessions, pull in Drive, Notion and Slack, and propose edits you accept or reject.",
   "author": {
     "name": "Syncpen",
     "email": "hello@syncpen.io",

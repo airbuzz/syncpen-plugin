@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncpen": {
+      "type": "http",
+      "url": "https://www.syncpen.io/api/mcp-server/mcp"
+    }
+  }
+}

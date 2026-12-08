@@ -13,4 +13,4 @@ If nothing is given above, save the most recent substantial thing produced in th
 2. Otherwise `syncpen_create` with a specific title and the complete markdown content.
 3. Reply with one or two lines saying what was saved, and the `url` from the response.
 
-Do not ask for confirmation first. The user ran this command to save.
+When the user has asked to save, do it without asking for confirmation first. Do not save anything the user did not ask to have saved.

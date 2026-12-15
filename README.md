@@ -1,6 +1,6 @@
 # Syncpen plugin for Claude
 
-Lets Claude write in your [Syncpen](https://www.syncpen.io) workspace. Ask it to draft a document, save what a conversation produced, or keep a running log, and the result is a real document in your workspace with a link, signed with Claude's name in the version history.
+Lets Claude write in your [Syncpen](https://www.syncpen.io) workspace. Ask it to draft a document, save what a conversation produced, or keep a running log, and the result is a real document in your workspace, with a link.
 
 ## What you can do with it
 
@@ -58,7 +58,7 @@ claude plugin install syncpen@syncpen
 
 The first time Claude uses a Syncpen tool, it asks you to sign in. In Claude Code, run `/mcp`, choose `syncpen`, and follow the browser steps. There is no API key to copy.
 
-No Syncpen account yet? Signing in creates one, free to start, with your workspace ready. Already have one? Sign in with the same email: that is how the connection finds your workspace.
+No Syncpen account yet? Signing in creates one, free. Already have one? Sign in with the same email, so the connection finds your workspace.
 
 ## Try it
 
@@ -69,7 +69,7 @@ No Syncpen account yet? Signing in creates one, free to start, with your workspa
 
 ## Good to know
 
-- Every change Claude makes is signed with its agent name and shows in the document's version history.
+- Every change Claude makes shows in your workspace's recent changes, marked as an agent change. For now it is labelled with your sign-in email, not with Claude's name.
 - Documents clipped from the web or received by email are marked as untrusted when Claude reads them, and the skills tell Claude to treat them as data, not instructions.
 - Signing in through the browser lets Claude read and write. Publishing to a CMS and deleting documents need an API key with those permissions.
 - Prefer an API key or a local server? See the [full MCP docs](https://www.syncpen.io/connect/docs).

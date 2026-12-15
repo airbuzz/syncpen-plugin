@@ -1,17 +1,30 @@
+<p align="center">
+  <img src="logo.png" alt="Syncpen" width="96" height="96">
+</p>
+
 # Syncpen plugin for Claude
 
-Lets Claude write in your [Syncpen](https://www.syncpen.io) workspace. Ask it to draft a document, save what a conversation produced, or keep a running log, and the result is a real document in your workspace, with a link.
+[Syncpen](https://www.syncpen.io) is the workspace where your team and its AI agents write, review and keep knowledge together. This plugin connects Claude to it. Ask for a document and you get a real one, in your workspace, with a link.
+
+## Why Syncpen
+
+- **One memory, shared.** What Claude writes doesn't stay in one chat. It lands in a workspace that your team and your other agents read too.
+- **Keep your agents.** Syncpen connects the agents you already use, Claude or any other that speaks MCP. It doesn't replace them.
+- **You stay in control.** Claude writes when you ask it to. On text you wrote, it proposes suggestions you accept or reject. Every agent change shows in your workspace's recent changes.
+- **Fewer tokens.** Claude searches first and reads the one document it needs, not everything that matches. On our own workspace, that uses about 5× fewer tokens.
 
 ## What you can do with it
 
 - **Write.** "Write the launch plan in Syncpen." Claude creates the document, complete, and gives you the link.
-- **Save.** "Save this." The decision, the final text or the findings from the conversation become a document. Not the transcript.
+- **Save.** "Save this." The decision, the final text or the findings become a document. Not the transcript.
 - **Carry on later.** "Log this session." Next time, "pick up where we left off" starts from that record.
 - **Bring things in.** "Summarize the Q3 file in my Drive into a doc." Works with Google Drive, Notion, Slack and news, when connected in Syncpen.
-- **Edit with you.** "Tighten my intro." Claude proposes each change as a suggestion you accept or reject.
-- **Find.** "What did we decide about pricing?" Claude searches first and reads one document, not ten.
+- **Edit with you.** "Tighten my intro." Each change arrives as a suggestion.
+- **Find.** "What did we decide about pricing?"
 
 ## Commands
+
+Plain words work just as well. The commands are shortcuts.
 
 | Command | What it does |
 |---|---|
@@ -35,10 +48,6 @@ These load on their own when they apply. You do not call them.
 | `conventions` | Personal and team spaces, links between documents, keeping folders tidy. |
 | `publish` | Send a document to WordPress, Ghost or Sanity, as a draft unless you say otherwise. |
 
-## The connection
-
-The plugin adds Syncpen's hosted MCP server (`https://www.syncpen.io/api/mcp-server/mcp`). Nothing is installed locally.
-
 ## Install
 
 In Claude Code:
@@ -54,24 +63,23 @@ claude plugin marketplace add airbuzz/syncpen-plugin
 claude plugin install syncpen@syncpen
 ```
 
+The plugin adds one connection, to Syncpen's hosted MCP server (`https://www.syncpen.io/api/mcp-server/mcp`). Nothing runs on your machine.
+
 ## Sign in
 
 The first time Claude uses a Syncpen tool, it asks you to sign in. In Claude Code, run `/mcp`, choose `syncpen`, and follow the browser steps. There is no API key to copy.
 
-No Syncpen account yet? Signing in creates one, free. Already have one? Sign in with the same email, so the connection finds your workspace.
+No Syncpen account? Signing in creates one, free. Already have one? Use the same email, so Claude finds your workspace.
 
-## Try it
+## Bring your team
 
-- "Write a one-page brief on our onboarding flow in Syncpen."
-- `/syncpen:save` at the end of a working session.
-- "Read my draft and suggest tighter edits. I'll accept or reject each one."
-- `/syncpen:catch-up since yesterday`
+You start in a personal space. To share, create a team in Syncpen and invite people. Then ask Claude to write in the team space. Your team, and their agents, work from the same documents.
 
 ## Good to know
 
-- Every change Claude makes shows in your workspace's recent changes, marked as an agent change. For now it is labelled with your sign-in email, not with Claude's name.
-- Documents clipped from the web or received by email are marked as untrusted when Claude reads them, and the skills tell Claude to treat them as data, not instructions.
-- Signing in through the browser lets Claude read and write. Publishing to a CMS and deleting documents need an API key with those permissions.
+- Documents clipped from the web or received by email are marked as untrusted when Claude reads them. The skills tell Claude to treat them as data, not instructions.
+- Signing in lets Claude read and write. Publishing to a CMS and deleting documents need an API key with those permissions.
+- For now, agent changes are labelled with your sign-in email, not with Claude's name.
 - Prefer an API key or a local server? See the [full MCP docs](https://www.syncpen.io/connect/docs).
 
 ## Links

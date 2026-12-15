@@ -1,6 +1,6 @@
 <p align="center">
   <img src="logo.png" alt="Syncpen" width="96" height="96">
-  <img src="Markdown-mark.svg.webp" width="90" height="auto" fill="white" />
+  <img src="Markdown-mark.svg.webp" width="90" height="auto" fill="#fffff" />
 </p>
 
 # Syncpen plugin for Claude

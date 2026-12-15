@@ -56,9 +56,9 @@ claude plugin install syncpen@syncpen
 
 ## Sign in
 
-You need a Syncpen account. It is free to start at [syncpen.io](https://www.syncpen.io).
+The first time Claude uses a Syncpen tool, it asks you to sign in. In Claude Code, run `/mcp`, choose `syncpen`, and follow the browser steps. There is no API key to copy.
 
-The first time Claude uses a Syncpen tool, it asks you to sign in. In Claude Code, run `/mcp`, choose `syncpen`, and follow the browser steps. Sign in with the same email as your Syncpen account: that is how the connection finds your workspace. There is no API key to copy.
+No Syncpen account yet? Signing in creates one, free to start, with your workspace ready. Already have one? Sign in with the same email: that is how the connection finds your workspace.
 
 ## Try it
 

@@ -1,6 +1,5 @@
 <p align="center">
   <img src="logo.png" alt="Syncpen" width="96" height="96"><br />
-  <img src="Markdown-mark.svg.webp" width="90" height="auto" fill="#fffff" />
 </p>
 
 # Syncpen plugin for Claude
@@ -12,7 +11,7 @@
 - **One memory, shared.** What Claude writes doesn't stay in one chat. It lands in a workspace that your team and your other agents read too.
 - **Keep your agents.** Syncpen connects the agents you already use, Claude or any other that speaks MCP. It doesn't replace them.
 - **You stay in control.** Claude writes when you ask it to. On text you wrote, it proposes suggestions you accept or reject. Every agent change shows in your workspace's recent changes.
-- **Fewer tokens.** Claude searches first and reads the one document it needs, not everything that matches. On our own workspace, that uses about 5× fewer tokens.
+- **Fewer tokens.** Claude searches first and reads the one document it needs, not everything that matches.
 
 ## What you can do with it
 
@@ -82,6 +81,12 @@ You start in a personal space. To share, create a team in Syncpen and invite peo
 - Signing in lets Claude read and write. Publishing to a CMS and deleting documents need an API key with those permissions.
 - For now, agent changes are labelled with your sign-in email, not with Claude's name.
 - Prefer an API key or a local server? See the [full MCP docs](https://www.syncpen.io/connect/docs).
+
+<p align="center">
+  <strong>syncpen</strong> is <strong>markdown native</strong>
+  <br><br>
+  <img src="./Markdown-mark.svg.webp" width="90" />
+</p>
 
 ## Links
 
